@@ -1,0 +1,5 @@
+site_name: Wan 3.0 Multimodal Video Reference Docs
+theme:
+  name: readthedocs
+nav:
+  - Technical Overview: index.md
